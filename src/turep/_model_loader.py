@@ -10,7 +10,7 @@ from platformdirs import user_cache_dir
 
 from ._fanvi import FANVI
 
-MODEL_URL = "https://zenodo.org/records/19005962/files/turep_cctr.zip"
+MODEL_URL = "https://zenodo.org/records/24635810/files/turep_cctr.zip"
 MODEL_DIR_NAME = "turep_cctr"
 MODEL_ZIP_NAME = "turep_cctr.zip"
 
