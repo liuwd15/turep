@@ -45,7 +45,7 @@ def predict_tr(
     adata_query: ad.AnnData,
     anvi: FANVI,
     sample_key: str,
-    epoch: int = 50,
+    epoch: int = 20,
     batch_size: int = 128,
     use_layer: str | None = None,
 ) -> ad.AnnData:
@@ -63,7 +63,7 @@ def predict_tr(
     sample_key
         Key in adata_query.obs containing sample identifiers for batch processing.
     epoch
-        Number of training epochs for the archetype model (default: 50).
+        Number of training epochs for the archetype model (default: 20).
     batch_size
         Batch size for training (default: 128).
     use_layer
@@ -134,7 +134,7 @@ def predict_tr_pretrained(
     adata_query: ad.AnnData,
     sample_key: str = "sample_id",
     local_dir: str | None = None,
-    epoch: int = 50,
+    epoch: int = 20,
     batch_size: int = 128,
     use_layer: str | None = None,
 ) -> ad.AnnData:
@@ -183,7 +183,7 @@ def predict_tr_spatial(
     adata_ref: ad.AnnData,
     sample_key: str | None = None,
     batch_key: str = "cancer",
-    epoch: int = 30,
+    epoch: int = 20,
     batch_size: int = 128,
     use_layer: str | None = None,
     **model_configs,
@@ -205,7 +205,7 @@ def predict_tr_spatial(
     batch_key
         Key in adata_ref.obs containing batch information (default: "cancer").
     epoch
-        Number of training epochs (default: 30).
+        Number of training epochs (default: 20).
     batch_size
         Batch size for training (default: 128).
     use_layer

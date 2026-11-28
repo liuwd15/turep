@@ -7,7 +7,7 @@ where = ["src"]
 
 [project]
 name = "turep"
-version = "0.1.1"
+version = "0.1.2"
 description = "Tumor-reactivity prediction for single-cell and spatial transcriptomics data."
 readme = "README.md"
 requires-python = ">=3.11"
